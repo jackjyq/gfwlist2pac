@@ -1,6 +1,6 @@
 /**
  * genpac 2.1.0 https://github.com/JinnLynn/genpac
- * Generated: 2026-12-06 04:44:00
+ * Generated: 2026-12-07 05:01:23
  * GFWList Last-Modified: 2026-12-04 09:44:13
  * GFWList From: local[/home/runner/work/gfwlist2pac/gfwlist2pac/gfwlist/gfwlist.txt]
  */
