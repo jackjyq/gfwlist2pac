@@ -1,4 +1,4 @@
- * Generated: 2026-12-11 12:40:53
+ * Generated: 2026-12-12 12:52:06
  * GFWList Last-Modified: 2026-12-11 10:07:29
 # gfwlist2pac
 
