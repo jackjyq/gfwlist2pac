@@ -1,5 +1,5 @@
- * Generated: 2026-12-25 03:46:08
- * GFWList Last-Modified: 2026-12-18 13:58:24
+ * Generated: 2026-12-26 03:44:00
+ * GFWList Last-Modified: 2026-12-25 15:06:39
 # gfwlist2pac
 
 Automatically convert gfwlist to pac.js file everyday

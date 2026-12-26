@@ -1,7 +1,7 @@
 /**
  * genpac 2.1.0 https://github.com/JinnLynn/genpac
- * Generated: 2026-12-25 03:46:08
- * GFWList Last-Modified: 2026-12-18 13:58:24
+ * Generated: 2026-12-26 03:44:00
+ * GFWList Last-Modified: 2026-12-25 15:06:39
  * GFWList From: local[/home/runner/work/gfwlist2pac/gfwlist2pac/gfwlist/gfwlist.txt]
  */
 
@@ -4068,6 +4068,7 @@ var rules = [
             "weijingsheng.org",
             "weiming.info",
             "weisuo.ws",
+            "welib.gl",
             "welt.de",
             "wemigrate.org",
             "wengewang.org",
